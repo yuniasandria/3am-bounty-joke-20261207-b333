@@ -1,3 +1,7 @@
+[![make.fun · u-irvan-motion-the-3am-bounty-joke-a6994c21](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-3am-bounty-joke-a6994c21)
+[![rank](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/yuniasandria/3am-bounty-joke-20261207-b333/rank.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-3am-bounty-joke-a6994c21)
+[![reward](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/yuniasandria/3am-bounty-joke-20261207-b333/reward.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-3am-bounty-joke-a6994c21)
+
 # The 3AM Bounty Joke — batch 333 (v2)
 
 Entry for the make.fun competition `u-irvan-motion-the-3am-bounty-joke-a6994c21` ("The 3AM Bounty Joke", creator u-irvan-motion). FREE, $2 pot, paidPlaces 1 (rank 1 only). Deadline 2026-12-07T16:10:00Z. Gate: exactly one line, 1-140 chars, written to `$MAKEFUN_OUTPUT_DIR/entry.txt` (no trailing newline).
